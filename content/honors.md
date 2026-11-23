@@ -2,13 +2,21 @@
 
 ---
 
-### 2023-2026
+### 2026-Present
 
 ---
 
+- 2026: *Antigravity for Scientific Support* (USD 1,200), Google, US
 - 2026: *ChatGPT for Academic Researchers* (USD 12,000), OpenAI, US
 - 2026: *PLDI Travel Grant Award* (USD 1,500), SIGPLAN PAC, ACM SIGPLAN
 - 2026: *Hasler Foundation Award* (CHF 50,000), Hasler Stiftung, Switzerland
+
+---
+
+### 2023-2025
+
+---
+
 - 2025: *Excellent Star Youth*, Ant Group, China
 - 2024: *Distinguished Dissertation Award*, JSCS, China
 - 2024: *Distinguished Dissertation Award*, ACM Nanjing, China
