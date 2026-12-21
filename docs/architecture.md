@@ -4,7 +4,7 @@ The design behind the console homepage: constraints, layout, module responsibili
 
 ## Principles
 
-1. Zero build pipeline: vanilla JavaScript (ES6+), HTML5, and CSS3 run directly in the browser.
+1. Zero build pipeline: vanilla JavaScript (ES6+), HTML5, and CSS3 run directly in the browser. `sync-seo.py` is an authoring helper for the SEO blocks in `index.html`, not a step required to serve the site.
 2. Config-driven: commands, site metadata, and AI settings live in [console.config.yaml](../console.config.yaml).
 3. Decoupled content: pages are Markdown files under `content/`, loaded on demand.
 4. Local execution: the optional AI chat runs a WebLLM model through WebGPU in the browser.
@@ -20,6 +20,8 @@ The design behind the console homepage: constraints, layout, module responsibili
 ├── scripts/                Application modules; index.html loads them in dependency order
 ├── styles/                 console.css for the terminal UI, chat.css for the chat UI
 ├── images/ and pdfs/       Static assets; PDFs are registered with the knowledge base
+├── sync-seo.py             Authoring helper: regenerates the SEO blocks in index.html
+├── seo.json                Publication order/exclusions and tool order/descriptions for sync-seo.py
 ├── deploy.sh               Deployment helper for GitHub Pages
 └── favicons/, manifest.json, robots.txt, sitemap.xml   PWA and SEO assets
 ```

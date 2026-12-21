@@ -33,7 +33,7 @@ I received my Ph.D. from the [Institute of Computer Software (ICS)](https://ics.
 
 *Research* (`/high` `/pubs`)
 
-My research interests broadly span compiler systems, operating systems, and systems software, especially language virtual machines, optimizing compilers, and Android systems. I'm now working on leveraging large language models to facilitate compiler optimization and fuzzing.
+My research interests broadly span compiler systems, operating systems, and systems software, especially language virtual machines, optimizing compilers, and Android systems. I'm now working on leveraging large language models to facilitate compiler research, such as verification and optimization.
 
 **Keywords**: compilers (LLVM/GCC), language VMs (HotSpot/OpenJ9/Graal/ART; V8/JSC), Android systems, LLM agents
 ---

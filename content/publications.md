@@ -72,7 +72,7 @@ In: ACM Transactions on Software Engineering and Methodology<br/>
 ·
 [Synsema](https://github.com/levinwinter/synsema)<br/>
 Levin Winter, **Cong Li**, Hao Sun, and Zhendong Su<br/>
-In: Proceedings of the 2027 Annual Conference on Neural Information Processing Systems (to appear)<br/>
+In: Proceedings of the 2026 Annual Conference on Neural Information Processing Systems (to appear)<br/>
 
 ---
 

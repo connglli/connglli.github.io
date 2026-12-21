@@ -13,6 +13,18 @@ BRANCH=$(git branch --show-current)
 echo "Current branch: $BRANCH"
 echo ""
 
+# The SEO mirrors in index.html are generated from the content pages.
+# Ask before regenerating so a deploy never rewrites index.html silently.
+echo "SEO blocks in index.html are generated from content/publications.md and content/opensource.md."
+read -p "Regenerate SEO blocks before deploying? (y/n) " -n 1 -r
+echo
+if [[ $REPLY =~ ^[Yy]$ ]]; then
+    python3 sync-seo.py
+else
+    echo "Skipping SEO sync."
+fi
+echo ""
+
 # Show changes
 echo "Changes to commit:"
 git status --short

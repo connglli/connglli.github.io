@@ -1,0 +1,96 @@
+{
+  "publications": {
+    "order": [
+      "SOSP'23",
+      "PLDI'26",
+      "TOCS'25",
+      "arXiv'26",
+      "ASPLOS'24",
+      "ASE'24",
+      "ICSE'22",
+      "ESEC/FSE'22",
+      "ASPLOS'27",
+      "NeurIPS'26",
+      "TOSEM'26",
+      "TSE'25",
+      "ASE'25",
+      "arXiv'25"
+    ],
+    "exclude": ["ICSME'26", "JOS'22", "APSEC'18"],
+    "organizationAuthors": ["CodeFuse & Ling Team, Ant Group"]
+  },
+  "tools": [
+    {
+      "name": "Artemis",
+      "description": "JIT compiler validation via compilation space exploration"
+    },
+    {
+      "name": "Reify",
+      "description": "Semantic reification for random program generation"
+    },
+    {
+      "name": "alive-next",
+      "description": "Interactive translation validation for LLVM"
+    },
+    {
+      "name": "RefractIR",
+      "description": "Symbolic language for program generation"
+    },
+    {
+      "name": "Apollo",
+      "description": "JIT compiler testing tool"
+    },
+    {
+      "name": "MetaMut",
+      "description": "LLM-generated mutation operators for compiler fuzzing"
+    },
+    {
+      "name": "C2Fuzz",
+      "description": "Fuzzer for the HotSpot JIT compiler"
+    },
+    {
+      "name": "Codoku",
+      "description": "Code sudoku puzzles for coding agents"
+    },
+    {
+      "name": "Synsema",
+      "description": "Syntax-guided learning of semantically valid programs"
+    },
+    {
+      "name": "llvm-harness",
+      "description": "Agentic harness for real-world compilers"
+    },
+    {
+      "name": "Vero",
+      "description": "Verified code generation from specification to kernel commit"
+    },
+    {
+      "name": "CommitUp",
+      "description": "LLM-driven test suite evolution"
+    },
+    {
+      "name": "RepoAgent",
+      "description": "Repository-level retrieval-augmented generation agent"
+    },
+    {
+      "name": "RepoET",
+      "description": "Snippet retrieval for repository tasks"
+    },
+    {
+      "name": "HQCM",
+      "description": "Code change understanding with small-scale language models"
+    },
+    {
+      "name": "Rx",
+      "description": "Cross-device record and replay for Android apps"
+    },
+    {
+      "name": "Jigsaw",
+      "description": "Push-button synthesis of watch companions for Android apps"
+    },
+    {
+      "name": "tiny_clib",
+      "description": "A tiny C library"
+    }
+  ]
+}

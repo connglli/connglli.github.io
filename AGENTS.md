@@ -10,14 +10,17 @@ Design, module map, and execution flows: [docs/architecture.md](docs/architectur
 
 ## Commands
 
-No build, compilation, bundling, linting, or test tooling exists. Edit a source file and reload the browser.
+The site has no build step: edit a source file and reload the browser. `sync-seo.py` is an authoring helper for the SEO blocks in `index.html`; `deploy.sh` asks before running it.
 
 ```bash
 # View locally. fetch() requires HTTP, so file:// URLs do not work.
 python3 -m http.server 8080
 # Open http://localhost:8080/index.html
 
-# Deploy: prints changed files, asks for confirmation, commits, pushes.
+# Regenerate the SEO blocks in index.html from content/ and seo.json.
+python3 sync-seo.py
+
+# Deploy: asks whether to sync SEO blocks, prints changed files, asks for confirmation, commits, pushes.
 ./deploy.sh
 ```
 
@@ -108,7 +111,7 @@ Commit message style: [docs/AGENTS.md](docs/AGENTS.md).
 
 ## Common pitfalls
 
-* Do not add build tools; the project has no build step on purpose.
+* Do not add build tools; the site has no build step. `sync-seo.py` is the only authoring helper and runs only on request.
 * Do not add npm packages; the runtime stays dependency-free (see the overview for the one declared package).
 * Do not introduce frameworks; stay vanilla JS.
 * Do not create test files; there is no test infrastructure.

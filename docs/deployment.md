@@ -8,7 +8,19 @@ The site is static HTML, CSS, and JavaScript, so it deploys to GitHub Pages with
 ./deploy.sh
 ```
 
-`deploy.sh` prints the current branch and the changed files, asks for confirmation, prompts for a commit message (default: "Update"), stages all changes, commits, pushes the checked-out branch to GitHub, and prints the site URL.
+`deploy.sh` prints the current branch, asks whether to regenerate the SEO blocks in `index.html`, prints the changed files, asks for confirmation, prompts for a commit message (default: "Update"), stages all changes, commits, pushes the checked-out branch to GitHub, and prints the site URL.
+
+## SEO sync
+
+The publication and tool lists in `index.html` appear twice: as JSON-LD `ItemList` blocks for search engines and as `<noscript>` lists for readers without JavaScript. Both copies are generated from [content/publications.md](../content/publications.md) and [content/opensource.md](../content/opensource.md) by [sync-seo.py](../sync-seo.py).
+
+```bash
+python3 sync-seo.py
+```
+
+`sync-seo.py` rewrites the regions between the `BEGIN GENERATED` and `END GENERATED` comments in `index.html`. The importance order, excluded venue labels, tool order, and tool descriptions live in [seo.json](../seo.json); titles, authors, venues, links, and years come from the content pages. `python3 sync-seo.py --check` exits non-zero when `index.html` is stale.
+
+`deploy.sh` asks before running the script. Declining the prompt skips the sync and leaves `index.html` unchanged.
 
 ## Manual deployment
 
