@@ -23,12 +23,24 @@ In: Proceedings of the 2027 ACM International Conference on Architectural Suppor
 ---
 
 `arXiv'26`
+*Interactive Translation Validation for Real-World Systems*
+[Preprint](pdfs/itv_arxiv26.pdf)
+·
+[alive-next](https://github.com/connglli/alive-next)<br/>
+**Cong Li**, Yunbo Ni, Shaohua Li, and Zhendong Su<br/>
+In: arXiv > Computer Science > Software Engineering; Programming Languages<br/>
+
+---
+
+`arXiv'26`
 *Codoku: Renewable Program-Reasoning Challenges for Frontier Coding Agents*
 [Preprint](pdfs/codoku_arxiv26.pdf)
 ·
 [Codoku](https://github.com/connglli/Codoku)<br/>
 **Cong Li**, Hao Sun, Zenan Li, and Zhendong Su<br/>
-In: arXiv > Computer Science > Software Engineering<br/>
+In: arXiv > Computer Science > Software Engineering; Artificial Intelligence<br/>
+
+---
 
 `arXiv'26`
 *Agentic Harness for Real-World Compilers*
@@ -36,7 +48,7 @@ In: arXiv > Computer Science > Software Engineering<br/>
 ·
 [llvm-harness](https://github.com/dtcxzyw/llvm-harness)<br/>
 Yingwei Zheng^✦^, **Cong Li**^✦^, Shaohua Li, Yuqun Zhang, and Zhendong Su<br/>
-In: arXiv > Computer Science > Software Engineering<br/>
+In: arXiv > Computer Science > Software Engineering; Artificial Intelligence<br/>
 
 ---
 
