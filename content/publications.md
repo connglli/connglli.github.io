@@ -8,7 +8,7 @@
 
 `ASPLOS'27`
 *From Specification to Kernel Commit: Verified Code Generation on Real-World Systems*
-[Preprint](pdfs/vero_asplos27.pdf)
+[PDF](pdfs/vero_asplos27.pdf)
 ·
 [Vero](https://github.com/SunHao-0/Vero)
 ·
@@ -26,7 +26,9 @@ In: Proceedings of the 2027 ACM International Conference on Architectural Suppor
 *Interactive Translation Validation for Real-World Systems*
 [Preprint](pdfs/itv_arxiv26.pdf)
 ·
-[alive-next](https://github.com/connglli/alive-next)<br/>
+[alive-next](https://github.com/connglli/alive-next)
+·
+[Playground](https://connglli.github.io/alive-next)<br/>
 **Cong Li**, Yunbo Ni, Shaohua Li, and Zhendong Su<br/>
 In: arXiv > Computer Science > Software Engineering; Programming Languages<br/>
 
@@ -80,7 +82,7 @@ In: ACM Transactions on Software Engineering and Methodology<br/>
 
 `NeurIPS'26`
 *Synsema: Syntax-Guided Learning of Semantically Valid Programs*
-[Preprint](pdfs/synsema_neurips26.pdf)
+[PDF](pdfs/synsema_neurips26.pdf)
 ·
 [Synsema](https://github.com/levinwinter/synsema)<br/>
 Levin Winter, **Cong Li**, Hao Sun, and Zhendong Su<br/>
